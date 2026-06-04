@@ -50,7 +50,7 @@
 ## 🎬 产品截图
 
 <div align="center">
-  <img src="./screenshots/home.png" alt="苏航 首页" width="100%" />
+  <img src="./screenshots/home.jpg" alt="苏航 首页" width="100%" />
   <br/>
   <sub><b>全栈工程师 / AI 产品经理的个人作品集</b></sub>
 </div>
